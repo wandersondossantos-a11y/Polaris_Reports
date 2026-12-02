@@ -1,121 +1,168 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Resumo semanal dos turnos · 15/11 a 21/11/2026</title>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumo semanal dos turnos · 22/11 a 28/11/2026</title>
 <style>
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f3f5f9;color:#1d2433;font-size:14px}
-header{background:linear-gradient(135deg,#1b2a4a,#2d4a7a);color:#fff;padding:24px 32px}
-header h1{margin:0 0 6px;font-size:22px}
-.tag{display:inline-block;background:#ffd23f;color:#1b2a4a;font-weight:bold;padding:3px 10px;border-radius:4px;font-size:12px}
-main{max-width:1100px;margin:0 auto;padding:20px;display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
-.card{grid-column:span 12;background:#fff;border-radius:8px;padding:18px 20px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
-h2{font-size:17px;margin:0 0 12px;color:#1b2a4a}
-h3{font-size:14px;margin:16px 0 8px;color:#2d4a7a}
-.muted{color:#6b7385;font-weight:normal;font-size:13px}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{padding:7px 8px;border-bottom:1px solid #e6e9f0;text-align:left}
-th{background:#f0f3f9;color:#1b2a4a}
-.r{text-align:right}
-.pill{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;font-weight:bold}
-.pill.good{background:#dff5e6;color:#17693a}
-.pill.warn{background:#fff1cc;color:#8a5a00}
-.pill.bad{background:#fde0e0;color:#a31d1d}
-.pill.neutral{background:#eceff4;color:#55606f}
-.gap{background:#fff7e0;border-left:4px solid #f0a500;padding:9px 12px;border-radius:4px;margin:6px 0}
-.callout{background:#fff7e0;border-left:4px solid #f0a500}
-.callout ul{margin:6px 0 0 18px;padding:0}
-.note{color:#55606f;font-size:12px}
-.legend{font-size:12px;color:#55606f;margin-top:8px}
-</style></head>
+  :root { --navy:#1b2a4a; --navy2:#2c3e66; --yellow:#ffe600; --ink:#1d2433; --muted:#6b7385; --line:#e3e7ef; --bg:#f5f7fb; --good:#1f8a4c; --bad:#c0392b; --warn:#b7791f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); font-size:14px; }
+  header { background:linear-gradient(120deg,var(--navy),var(--navy2)); color:#fff; padding:22px 32px; display:flex; align-items:center; gap:16px; }
+  header .tag { background:var(--yellow); color:var(--navy); font-weight:700; padding:4px 10px; border-radius:4px; font-size:12px; letter-spacing:.5px; }
+  header h1 { font-size:20px; margin:0; font-weight:600; }
+  main { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; padding:24px 32px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px 20px; grid-column:span 12; }
+  h2 { font-size:16px; margin:0 0 12px; color:var(--navy); }
+  h3 { font-size:14px; margin:14px 0 8px; color:var(--navy2); }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:middle; }
+  th { font-size:12px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.3px; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:10px; font-size:12px; font-weight:600; }
+  .pill.good { background:#e3f5ea; color:var(--good); }
+  .pill.bad { background:#fbe5e2; color:var(--bad); }
+  .pill.warn { background:#fdf1d8; color:var(--warn); }
+  .pill.neutral { background:#eceff5; color:var(--muted); }
+  .gap { background:#fdf6e3; border-left:4px solid var(--warn); padding:12px 14px; border-radius:4px; }
+  .gap ul { margin:6px 0 0 18px; padding:0; }
+  .note { color:var(--muted); font-size:12px; margin-top:10px; }
+  .legend { color:var(--muted); font-size:12px; display:flex; gap:14px; flex-wrap:wrap; margin-top:8px; }
+  .sem { color:var(--muted); font-style:italic; }
+  @media (max-width:900px){ main{padding:16px;} }
+</style>
+</head>
 <body>
 <header>
-<span class="tag">SEMANAL</span>
-<h1>Resumo semanal dos turnos · 15/11 a 21/11/2026</h1>
-<div>Fulfillment · Polaris · período de domingo a sábado</div>
+  <span class="tag">POLARIS</span>
+  <h1>Resumo semanal dos turnos · 22/11 a 28/11/2026</h1>
 </header>
 <main>
-<section class="card">
-<h2>Resumo dos turnos</h2>
-<table>
-<thead><tr><th>Turno</th><th>Líder</th><th>Horário</th><th class='r'>AT média (meta 95%)</th><th class='r'>FS no prazo (meta 90%)</th><th class='r'>SF no prazo (meta 90%)</th></tr></thead>
-<tbody>
-<tr><td>T1</td><td>rhsoares</td><td>05:45–15:33</td><td class='r'>80%</td><td class='r'>36%</td><td class='r'>0%</td></tr>
-<tr><td>T2</td><td>elarocha</td><td>14:30–00:03</td><td class='r'>81%</td><td class='r'>21%</td><td class='r'>0%</td></tr>
-<tr><td>T3</td><td>wdossantos</td><td>23:00–07:50</td><td class='r'>70%</td><td class='r'>17%</td><td class='r'>0%</td></tr>
-</tbody></table>
-<div class="legend">Metas: AT 95% · FS e SF 90%. Todos os turnos ficaram abaixo da meta de AT e de FS/SF.</div>
-</section>
-<section class="card callout">
-<h2>Pontos em aberto</h2>
-<ul>
-<li>Os valores de produtividade de T1 são médias de equipe por processo, não somas por operador.</li>
-<li>AT de T2 atualizado nesta consulta (81%); a versão anterior mostrava 77%.</li>
-<li>T1 não tem registros de FS/SF em 19/11 (dado ausente na consulta).</li>
-</ul>
-</section>
 
-<section class="card">
-<h2>T1 · rhsoares <span class="muted">(05:45–15:33)</span></h2>
-<h3>Produtividade por processo (equipe, 15/11–21/11)</h3>
-<table><thead><tr><th>Processo</th><th class='r'>Efetiva u/h</th><th class='r'>Meta efetiva</th><th class='r'>% efetiva</th><th class='r'>Neta u/h</th><th class='r'>Meta neta</th><th class='r'>% neta</th></tr></thead><tbody>
-<tr><td>corrective_count</td><td class='r'>36,0</td><td class='r'>30,4</td><td class='r'><span class="pill good">119%</span></td><td class='r'>29,6</td><td class='r'>26,1</td><td class='r'><span class="pill good">114%</span></td></tr>
-<tr><td>cycle_count</td><td class='r'>184,1</td><td class='r'>201,5</td><td class='r'><span class="pill warn">91%</span></td><td class='r'>131,0</td><td class='r'>146,9</td><td class='r'><span class="pill bad">89%</span></td></tr>
-<tr><td>inbound_audit</td><td class='r'>188,6</td><td class='r'>148,2</td><td class='r'><span class="pill good">127%</span></td><td class='r'>138,1</td><td class='r'>115,4</td><td class='r'><span class="pill good">120%</span></td></tr>
-<tr><td>movable_audit</td><td class='r'>330,3</td><td class='r'>302,9</td><td class='r'><span class="pill good">109%</span></td><td class='r'>187,5</td><td class='r'>181,7</td><td class='r'><span class="pill good">103%</span></td></tr>
-<tr><td>open_transfer</td><td class='r'>75,8</td><td class='r'>113,8</td><td class='r'><span class="pill bad">67%</span></td><td class='r'>33,0</td><td class='r'>74,8</td><td class='r'><span class="pill bad">44%</span></td></tr>
-<tr><td>stock_audit</td><td class='r'>55,6</td><td class='r'>62,2</td><td class='r'><span class="pill bad">89%</span></td><td class='r'>47,2</td><td class='r'>48,6</td><td class='r'><span class="pill warn">97%</span></td></tr>
-</tbody></table>
-<h3>Available Time por operador (meta 95%)</h3>
-<table><thead><tr><th>Operador</th><th class='r'>AT (15/11–21/11)</th></tr></thead><tbody><tr><td>phnascimento</td><td class='r'><span class="pill good">96%</span></td></tr><tr><td>cjaguiar</td><td class='r'><span class="pill bad">89%</span></td></tr><tr><td>dajferreira</td><td class='r'><span class="pill bad">86%</span></td></tr><tr><td>kersantos</td><td class='r'><span class="pill bad">86%</span></td></tr><tr><td>eedomingos</td><td class='r'><span class="pill bad">86%</span></td></tr><tr><td>mblima</td><td class='r'><span class="pill bad">86%</span></td></tr><tr><td>giosalmeida</td><td class='r'><span class="pill bad">85%</span></td></tr><tr><td>antoniocar</td><td class='r'><span class="pill bad">85%</span></td></tr><tr><td>rosmatos</td><td class='r'><span class="pill bad">85%</span></td></tr><tr><td>arirferreira</td><td class='r'><span class="pill bad">84%</span></td></tr><tr><td>edrodrigues</td><td class='r'><span class="pill bad">84%</span></td></tr><tr><td>edevangelist</td><td class='r'><span class="pill bad">80%</span></td></tr><tr><td>emessantos</td><td class='r'><span class="pill bad">79%</span></td></tr><tr><td>hugsreis</td><td class='r'><span class="pill bad">79%</span></td></tr><tr><td>lucdsilva</td><td class='r'><span class="pill bad">78%</span></td></tr><tr><td>mugraciano</td><td class='r'><span class="pill bad">69%</span></td></tr><tr><td>josecsi</td><td class='r'><span class="pill bad">66%</span></td></tr><tr><td>tamoreira</td><td class='r'><span class="pill bad">65%</span></td></tr><tr><td>davidcsouza</td><td class='r'><span class="pill bad">64%</span></td></tr><tr><td>alidossantos</td><td class='r'><span class="pill bad">62%</span></td></tr></tbody></table><div class='legend'>1 de 20 operadores atingem a meta de 95%. Média da equipe: 79,7%.</div>
-<h3>Fast Start / Strong Finish por dia (meta 90%)</h3>
-<table><thead><tr><th>Dia</th><th class='r'>Fast Start no prazo</th><th class='r'>Strong Finish no prazo</th></tr></thead><tbody><tr><td>15/11</td><td class='r'>2 de 2</td><td class='r'>0 de 3</td></tr><tr><td>16/11</td><td class='r'>2 de 5</td><td class='r'>0 de 6</td></tr><tr><td>17/11</td><td class='r'>sem registros</td><td class='r'>0 de 12</td></tr><tr><td>18/11</td><td class='r'>sem registros</td><td class='r'>0 de 11</td></tr><tr><td>19/11</td><td class='r'>sem dado</td></tr><tr><td>20/11</td><td class='r'>sem registros</td><td class='r'>0 de 9</td></tr><tr><td>21/11</td><td class='r'>0 de 4</td><td class='r'>0 de 7</td></tr><tr><td><b>Semana</b></td><td class='r'><b>4 de 11 (36%)</b></td><td class='r'><b>0 de 48 (0%)</b></td></tr></tbody></table>
+  <section class="card">
+    <h2>1. Resumo dos turnos</h2>
+    <table>
+      <thead>
+        <tr><th>Turno</th><th>Líder (LDAP)</th><th>Horário</th><th class="num">AT médio</th><th class="num">FS no prazo</th><th class="num">SF no prazo</th><th class="num">Erro BRSP10 (CAD)</th></tr>
+      </thead>
+      <tbody><tr><td>T1</td><td>rhsoares</td><td>05:45–15:33</td><td class="num"><span class="pill bad">79%</span></td><td class="num"><span class="pill bad">50,0%</span></td><td class="num"><span class="pill bad">2,8%</span></td><td class="num" rowspan="3"><strong>0,033%</strong><br><span class="pill good">meta 0,17%</span></td></tr><tr><td>T2</td><td>elarocha</td><td>14:30–00:03</td><td class="num"><span class="pill bad">77%</span></td><td class="num"><span class="pill bad">3,4%</span></td><td class="num"><span class="pill bad">1,4%</span></td></tr><tr><td>T3</td><td>wdossantos</td><td>23:00–07:50</td><td class="num"><span class="pill bad">70%</span></td><td class="num"><span class="pill bad">50,0%</span></td><td class="num"><span class="pill bad">5,6%</span></td></tr></tbody>
+    </table>
+    <p class="note">Metas: AT 95% · FS 90% · SF 90% · erro BRSP10 0,17%. Escopo: CAD BRSP10, excluindo Meal Accuracy. Produtividade efetiva = unidades / horas efetivas; neta = unidades / horas do processo.</p>
+  </section>
 
-</section>
+  <section class="card">
+    <h2>Erro BRSP10 (CAD) · semana 22/11 a 28/11</h2>
+    <table>
+      <thead><tr><th>Dia</th><th class="num">Erros</th><th class="num">Unidades processadas</th><th class="num">Taxa de erro</th></tr></thead>
+      <tbody>
+        <tr><td>22/11 dom</td><td class="num">0</td><td class="num">2.240</td><td class="num">0%</td></tr>
+        <tr><td>23/11 seg</td><td class="num">0</td><td class="num">8.442</td><td class="num">0%</td></tr>
+        <tr><td>24/11 ter</td><td class="num">19</td><td class="num">16.890</td><td class="num">0,113%</td></tr>
+        <tr><td>25/11 qua</td><td class="num">8</td><td class="num">19.563</td><td class="num">0,041%</td></tr>
+        <tr><td>26/11 qui</td><td class="num">2</td><td class="num">20.552</td><td class="num">0,010%</td></tr>
+        <tr><td>27/11 sex</td><td class="num">0</td><td class="num">11.213</td><td class="num">0%</td></tr>
+        <tr><td>28/11 sáb</td><td class="num">0</td><td class="num">8.534</td><td class="num">0%</td></tr>
+        <tr><td><strong>Semana</strong></td><td class="num"><strong>29</strong></td><td class="num"><strong>87.434</strong></td><td class="num"><strong>0,033%</strong> <span class="pill good">meta 0,17%</span></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Taxa = erros / unidades processadas (base oficial ICQA). Dados por CAD; a taxa por operador não foi extraída e segue "sem dado" nas seções dos turnos. Fonte: dashboard "Erros Operacionais" (v56, gerado em 01/12/2026).</p>
+  </section>
 
-<section class="card">
-<h2>T2 · elarocha <span class="muted">(14:30–00:03)</span></h2>
-<h3>Produtividade por processo (equipe, 15/11–21/11)</h3>
-<table><thead><tr><th>Processo</th><th class='r'>Efetiva u/h</th><th class='r'>Meta efetiva</th><th class='r'>% efetiva</th><th class='r'>Neta u/h</th><th class='r'>Meta neta</th><th class='r'>% neta</th></tr></thead><tbody>
-<tr><td>corrective_count</td><td class='r'>30,9</td><td class='r'>30,4</td><td class='r'><span class="pill good">102%</span></td><td class='r'>25,9</td><td class='r'>26,0</td><td class='r'><span class="pill warn">100%</span></td></tr>
-<tr><td>cubing_and_product_data</td><td class='r'>19,8</td><td class='r'>24,0</td><td class='r'><span class="pill bad">83%</span></td><td class='r'>15,5</td><td class='r'>16,4</td><td class='r'><span class="pill warn">95%</span></td></tr>
-<tr><td>cycle_count</td><td class='r'>243,1</td><td class='r'>201,5</td><td class='r'><span class="pill good">121%</span></td><td class='r'>186,8</td><td class='r'>147,3</td><td class='r'><span class="pill good">127%</span></td></tr>
-<tr><td>inbound_audit</td><td class='r'>168,1</td><td class='r'>148,1</td><td class='r'><span class="pill good">113%</span></td><td class='r'>128,5</td><td class='r'>115,5</td><td class='r'><span class="pill good">111%</span></td></tr>
-<tr><td>movable_audit</td><td class='r'>369,8</td><td class='r'>303,1</td><td class='r'><span class="pill good">122%</span></td><td class='r'>251,0</td><td class='r'>181,7</td><td class='r'><span class="pill good">138%</span></td></tr>
-<tr><td>open_transfer</td><td class='r'>65,2</td><td class='r'>112,5</td><td class='r'><span class="pill bad">58%</span></td><td class='r'>44,5</td><td class='r'>74,9</td><td class='r'><span class="pill bad">59%</span></td></tr>
-<tr><td>quarentine</td><td class='r'>18,6</td><td class='r'>86,1</td><td class='r'><span class="pill bad">22%</span></td><td class='r'>15,7</td><td class='r'>62,6</td><td class='r'><span class="pill bad">25%</span></td></tr>
-<tr><td>stock_audit</td><td class='r'>50,9</td><td class='r'>62,1</td><td class='r'><span class="pill bad">82%</span></td><td class='r'>38,2</td><td class='r'>48,5</td><td class='r'><span class="pill bad">79%</span></td></tr>
-</tbody></table>
-<h3>Available Time por operador (meta 95%)</h3>
-<table><thead><tr><th>Operador</th><th class='r'>AT (15/11–21/11)</th></tr></thead><tbody><tr><td>ext_maleoni</td><td class='r'><span class="pill bad">0%</span></td></tr><tr><td>rrebernar</td><td class='r'><span class="pill bad">53%</span></td></tr><tr><td>manfoazev</td><td class='r'><span class="pill bad">54%</span></td></tr><tr><td>francsateles</td><td class='r'><span class="pill bad">70%</span></td></tr><tr><td>lloerti</td><td class='r'><span class="pill bad">73%</span></td></tr><tr><td>hennunes</td><td class='r'><span class="pill bad">73%</span></td></tr><tr><td>mauricolivei</td><td class='r'><span class="pill bad">75%</span></td></tr><tr><td>michaelsasan</td><td class='r'><span class="pill bad">75%</span></td></tr><tr><td>fabmsantos</td><td class='r'><span class="pill bad">76%</span></td></tr><tr><td>cguatis</td><td class='r'><span class="pill bad">77%</span></td></tr><tr><td>afaerodrigue</td><td class='r'><span class="pill bad">88%</span></td></tr><tr><td>comenezes</td><td class='r'><span class="pill warn">92%</span></td></tr><tr><td>marcosbabarr</td><td class='r'><span class="pill warn">92%</span></td></tr><tr><td>alicesmorais</td><td class='r'><span class="pill warn">93%</span></td></tr><tr><td>larissabsant</td><td class='r'><span class="pill warn">93%</span></td></tr><tr><td>scicerosi</td><td class='r'><span class="pill warn">93%</span></td></tr><tr><td>pdjunior</td><td class='r'><span class="pill warn">93%</span></td></tr><tr><td>hapinheiro</td><td class='r'><span class="pill warn">93%</span></td></tr><tr><td>ycfreire</td><td class='r'><span class="pill warn">93%</span></td></tr><tr><td>jjssena</td><td class='r'><span class="pill warn">95%</span></td></tr><tr><td>accoisse</td><td class='r'><span class="pill warn">95%</span></td></tr><tr><td>jackssantana</td><td class='r'><span class="pill good">96%</span></td></tr><tr><td>jhonatacsant</td><td class='r'><span class="pill good">96%</span></td></tr><tr><td>evandrolsilv</td><td class='r'><span class="pill good">98%</span></td></tr></tbody></table><div class='legend'>3 de 24 operadores atingem a meta de 95%. Média da equipe: 80,6%.</div>
-<h3>Fast Start / Strong Finish por dia (meta 90%)</h3>
-<table><thead><tr><th>Dia</th><th class='r'>Fast Start no prazo</th><th class='r'>Strong Finish no prazo</th></tr></thead><tbody><tr><td>15/11</td><td class='r'>1 de 3</td><td class='r'>0 de 3</td></tr><tr><td>16/11</td><td class='r'>4 de 9</td><td class='r'>0 de 9</td></tr><tr><td>17/11</td><td class='r'>0 de 7</td><td class='r'>0 de 16</td></tr><tr><td>18/11</td><td class='r'>sem registros</td><td class='r'>0 de 16</td></tr><tr><td>19/11</td><td class='r'>0 de 4</td><td class='r'>0 de 16</td></tr><tr><td>20/11</td><td class='r'>sem registros</td><td class='r'>0 de 12</td></tr><tr><td>21/11</td><td class='r'>0 de 1</td><td class='r'>0 de 8</td></tr><tr><td><b>Semana</b></td><td class='r'><b>5 de 24 (21%)</b></td><td class='r'><b>0 de 80 (0%)</b></td></tr></tbody></table>
+  <section class="card">
+    <div class="gap">
+      <strong>Pontos em aberto</strong>
+      <ul>
+        <li>Taxa de erro BRSP10 por operador: o dashboard traz dados por CAD e por dia; a taxa por operador não foi extraída e segue "sem dado".</li>
+        <li>Meta de AT: a tarefa define 95%, mas o cartão da ferramenta usa 80%. O relatório usa 95% para a meta e mostra 80% como faixa de atenção.</li>
+        <li>O reporte de AT do T3 retornou 30 de 33 reps; os 3 restantes têm AT ≥ 88% e não aparecem na lista.</li>
+        <li>lloerti aparece nas equipes de rhsoares (T1) e elarocha (T2) com o mesmo fichaje COA de 325 min. Vale verificar se é cadastro duplicado.</li>
+        <li>Não consegui ler o layout de referência (caminho fora das pastas conectadas); o estilo foi escrito do zero, seguindo a mesma estrutura.</li>
+      </ul>
+    </div>
+  </section>
 
-</section>
+  <section class="card">
+    <h2>2. Turno T1 · rhsoares (05:45–15:33)</h2>
+    <h3>Produtividade por processo (semana)</h3>
+    <table>
+      <thead><tr><th>Processo</th><th class="num">Unidades</th><th class="num">Horas efetivas</th><th class="num">Horas do processo</th><th class="num">Efetiva (u/h)</th><th class="num">Neta (u/h)</th><th class="num">Meta ef. / neta</th></tr></thead>
+      <tbody><tr><td>corrective_count</td><td class="num">2.159</td><td class="num">59,48</td><td class="num">72,89</td><td class="num"><span class="pill good">36,3</span></td><td class="num">29,6</td><td class="num">31,1 / 27,5</td></tr><tr><td>cubing_and_product_data</td><td class="num">8</td><td class="num">0,30</td><td class="num">0,33</td><td class="num"><span class="pill good">26,8</span></td><td class="num">24,0</td><td class="num">24,0 / 16,4</td></tr><tr><td>cycle_count</td><td class="num">19.991</td><td class="num">95,59</td><td class="num">134,79</td><td class="num"><span class="pill good">209,1</span></td><td class="num">148,3</td><td class="num">207,9 / 148,3</td></tr><tr><td>inbound_audit</td><td class="num">12.621</td><td class="num">77,47</td><td class="num">103,48</td><td class="num"><span class="pill good">162,9</span></td><td class="num">122,0</td><td class="num">155,7 / 112,2</td></tr><tr><td>movable_audit</td><td class="num">6.054</td><td class="num">15,88</td><td class="num">22,12</td><td class="num"><span class="pill good">381,3</span></td><td class="num">273,7</td><td class="num">318,4 / 192,9</td></tr><tr><td>open_transfer</td><td class="num">1.256</td><td class="num">16,27</td><td class="num">29,76</td><td class="num"><span class="pill bad">77,2</span></td><td class="num">42,2</td><td class="num">115,5 / 73,6</td></tr><tr><td>quarentine</td><td class="num">98</td><td class="num">3,79</td><td class="num">5,69</td><td class="num"><span class="pill bad">25,8</span></td><td class="num">17,2</td><td class="num">86,1 / 61,6</td></tr><tr><td>stock_audit</td><td class="num">3.590</td><td class="num">61,51</td><td class="num">70,61</td><td class="num"><span class="pill warn">58,4</span></td><td class="num">50,8</td><td class="num">60,9 / 46,7</td></tr></tbody>
+    </table>
+    <h3>AT por operador (meta 95%)</h3>
+    <p class="note">Equipe: AT médio 79% · 21 reps · CIA 2 · COA 1</p>
+    <table>
+      <thead><tr><th>Operador</th><th class="num">AT</th><th class="num">TND (h)</th><th class="num">Utilização</th><th>Situação</th><th>Fichaje</th></tr></thead>
+      <tbody><tr><td>davidcsouza</td><td class="num"><span class="pill bad">67%</span></td><td class="num">0,5</td><td class="num">86%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>mblima</td><td class="num"><span class="pill bad">68%</span></td><td class="num">0,0</td><td class="num">7%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>edevangelist</td><td class="num"><span class="pill bad">69%</span></td><td class="num">0,2</td><td class="num">253%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>giosalmeida</td><td class="num"><span class="pill bad">72%</span></td><td class="num">0,4</td><td class="num">35%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>arirferreira</td><td class="num"><span class="pill bad">73%</span></td><td class="num">0,2</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>alidossantos</td><td class="num"><span class="pill bad">75%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>hugsreis</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,0</td><td class="num">11%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>eedomingos</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,3</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem">CIA 1 (64 min)</td></tr><tr><td>antoniocar</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem">CIA 1 (178 min)</td></tr><tr><td>emessantos</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>lucdsilva</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>dajferreira</td><td class="num"><span class="pill warn">81%</span></td><td class="num">0,3</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>phnascimento</td><td class="num"><span class="pill warn">83%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>rosmatos</td><td class="num"><span class="pill warn">83%</span></td><td class="num">0,3</td><td class="num">4%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>edrodrigues</td><td class="num"><span class="pill warn">84%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>tamoreira</td><td class="num"><span class="pill warn">84%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>cjaguiar</td><td class="num"><span class="pill warn">85%</span></td><td class="num">0,4</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>josecsi</td><td class="num"><span class="pill warn">85%</span></td><td class="num">0,0</td><td class="num">1%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>kersantos</td><td class="num"><span class="pill warn">85%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>mugraciano</td><td class="num"><span class="pill warn">88%</span></td><td class="num">0,2</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>lloerti</td><td class="num"><span class="pill warn">91%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem">COA 1 (325 min)</td></tr></tbody>
+    </table>
+    <h3>FS/SF por dia (meta 90%)</h3>
+    <table>
+      <thead><tr><th>Dia</th><th class="num">FS no prazo</th><th class="num">SF no prazo</th><th class="num">Atrasos (FS+SF)</th></tr></thead>
+      <tbody><tr><td>22/11 dom</td><td class="num">0 de 3</td><td class="num">1 de 5</td><td class="num">7</td></tr><tr><td>23/11 seg</td><td class="num">4 de 5</td><td class="num">0 de 5</td><td class="num">6</td></tr><tr><td>24/11 ter</td><td class="num">sem evento</td><td class="num">0 de 12</td><td class="num">12</td></tr><tr><td>25/11 qua</td><td class="num">sem evento</td><td class="num">0 de 1</td><td class="num">1</td></tr><tr><td>26/11 qui</td><td class="num">sem evento</td><td class="num">sem evento</td><td class="num">0</td></tr><tr><td>27/11 sex</td><td class="num">sem evento</td><td class="num">0 de 7</td><td class="num">7</td></tr><tr><td>28/11 sáb</td><td class="num">sem evento</td><td class="num">0 de 6</td><td class="num">6</td></tr><tr><td><strong>Semana</strong></td><td class="num"><strong>4 de 8 (50,0%)</strong></td><td class="num"><strong>1 de 36 (2,8%)</strong></td><td class="num"><strong>39</strong></td></tr></tbody>
+    </table>
+    <h3>Taxa de erro por operador (meta 0,17%)</h3>
+    <table>
+      <thead><tr><th>Operador</th><th class="num">Taxa de erro</th></tr></thead>
+      <tbody><tr><td colspan="2" class="sem">sem dado — sem fonte automática nesta tarefa</td></tr></tbody>
+    </table>
+  </section>
+  <section class="card">
+    <h2>3. Turno T2 · elarocha (14:30–00:03)</h2>
+    <h3>Produtividade por processo (semana)</h3>
+    <table>
+      <thead><tr><th>Processo</th><th class="num">Unidades</th><th class="num">Horas efetivas</th><th class="num">Horas do processo</th><th class="num">Efetiva (u/h)</th><th class="num">Neta (u/h)</th><th class="num">Meta ef. / neta</th></tr></thead>
+      <tbody><tr><td>corrective_count</td><td class="num">1.493</td><td class="num">46,23</td><td class="num">53,77</td><td class="num"><span class="pill good">32,3</span></td><td class="num">27,8</td><td class="num">31,0 / 27,3</td></tr><tr><td>cycle_count</td><td class="num">39.217</td><td class="num">183,11</td><td class="num">239,19</td><td class="num"><span class="pill good">214,2</span></td><td class="num">164,0</td><td class="num">208,1 / 148,3</td></tr><tr><td>inbound_audit</td><td class="num">14.302</td><td class="num">91,05</td><td class="num">119,30</td><td class="num"><span class="pill good">157,1</span></td><td class="num">119,9</td><td class="num">155,8 / 112,3</td></tr><tr><td>movable_audit</td><td class="num">4.900</td><td class="num">16,30</td><td class="num">23,61</td><td class="num"><span class="pill warn">300,7</span></td><td class="num">207,6</td><td class="num">318,4 / 192,4</td></tr><tr><td>open_transfer</td><td class="num">1.308</td><td class="num">22,53</td><td class="num">34,17</td><td class="num"><span class="pill bad">58,1</span></td><td class="num">38,3</td><td class="num">115,5 / 73,4</td></tr><tr><td>quarentine</td><td class="num">346</td><td class="num">10,64</td><td class="num">12,32</td><td class="num"><span class="pill bad">32,5</span></td><td class="num">28,1</td><td class="num">83,4 / 52,0</td></tr><tr><td>stock_audit</td><td class="num">4.440</td><td class="num">66,50</td><td class="num">86,16</td><td class="num"><span class="pill good">66,8</span></td><td class="num">51,5</td><td class="num">60,9 / 46,7</td></tr></tbody>
+    </table>
+    <h3>AT por operador (meta 95%)</h3>
+    <p class="note">Equipe: AT médio 77% · 26 reps · CIA 2 · COA 3</p>
+    <table>
+      <thead><tr><th>Operador</th><th class="num">AT</th><th class="num">TND (h)</th><th class="num">Utilização</th><th>Situação</th><th>Fichaje</th></tr></thead>
+      <tbody><tr><td>ext_maleoni</td><td class="num"><span class="pill bad">0%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>riaaparapar</td><td class="num"><span class="pill bad">47%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem">CIA 1 (660 min) · COA 1 (660 min)</td></tr><tr><td>ycfreire</td><td class="num"><span class="pill bad">50%</span></td><td class="num">0,0</td><td class="num">32%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>comenezes</td><td class="num"><span class="pill bad">61%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>jjssena</td><td class="num"><span class="pill bad">70%</span></td><td class="num">0,0</td><td class="num">4%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>pdjunior</td><td class="num"><span class="pill bad">73%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>rrebernar</td><td class="num"><span class="pill bad">73%</span></td><td class="num">0,0</td><td class="num">64%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>larissabsant</td><td class="num"><span class="pill bad">73%</span></td><td class="num">0,0</td><td class="num">179%</td><td>abaixo de 80%</td><td class="sem">CIA 1 (160 min)</td></tr><tr><td>jhonatacsant</td><td class="num"><span class="pill bad">73%</span></td><td class="num">0,0</td><td class="num">13%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>accoisse</td><td class="num"><span class="pill bad">74%</span></td><td class="num">0,0</td><td class="num">19%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>michaelsasan</td><td class="num"><span class="pill bad">75%</span></td><td class="num">0,0</td><td class="num">3%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>scicerosi</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,0</td><td class="num">303%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>alicesmorais</td><td class="num"><span class="pill warn">82%</span></td><td class="num">0,0</td><td class="num">42%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>cguatis</td><td class="num"><span class="pill warn">84%</span></td><td class="num">0,0</td><td class="num">921%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>marcosbabarr</td><td class="num"><span class="pill warn">86%</span></td><td class="num">0,0</td><td class="num">4%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>jackssantana</td><td class="num"><span class="pill warn">88%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>francsateles</td><td class="num"><span class="pill warn">88%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>fabmsantos</td><td class="num"><span class="pill warn">89%</span></td><td class="num">7,5</td><td class="num">225%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>hapinheiro</td><td class="num"><span class="pill warn">90%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>mauricolivei</td><td class="num"><span class="pill warn">90%</span></td><td class="num">0,0</td><td class="num">227%</td><td>atenção (80–94%)</td><td class="sem">COA 1 (372 min)</td></tr><tr><td>lloerti</td><td class="num"><span class="pill warn">90%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem">COA 1 (325 min)</td></tr><tr><td>micheleribei</td><td class="num"><span class="pill warn">90%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>afaerodrigue</td><td class="num"><span class="pill warn">90%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>manfoazev</td><td class="num"><span class="pill warn">91%</span></td><td class="num">0,0</td><td class="num">151%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>hennunes</td><td class="num"><span class="pill warn">92%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>evandrolsilv</td><td class="num"><span class="pill warn">94%</span></td><td class="num">0,0</td><td class="num">22%</td><td>atenção (80–94%)</td><td class="sem"></td></tr></tbody>
+    </table>
+    <h3>FS/SF por dia (meta 90%)</h3>
+    <table>
+      <thead><tr><th>Dia</th><th class="num">FS no prazo</th><th class="num">SF no prazo</th><th class="num">Atrasos (FS+SF)</th></tr></thead>
+      <tbody><tr><td>22/11 dom</td><td class="num">0 de 2</td><td class="num">0 de 3</td><td class="num">5</td></tr><tr><td>23/11 seg</td><td class="num">0 de 5</td><td class="num">0 de 10</td><td class="num">15</td></tr><tr><td>24/11 ter</td><td class="num">0 de 7</td><td class="num">1 de 15</td><td class="num">21</td></tr><tr><td>25/11 qua</td><td class="num">0 de 2</td><td class="num">0 de 16</td><td class="num">18</td></tr><tr><td>26/11 qui</td><td class="num">0 de 4</td><td class="num">0 de 15</td><td class="num">19</td></tr><tr><td>27/11 sex</td><td class="num">0 de 4</td><td class="num">0 de 9</td><td class="num">13</td></tr><tr><td>28/11 sáb</td><td class="num">1 de 5</td><td class="num">0 de 4</td><td class="num">8</td></tr><tr><td><strong>Semana</strong></td><td class="num"><strong>1 de 29 (3,4%)</strong></td><td class="num"><strong>1 de 72 (1,4%)</strong></td><td class="num"><strong>99</strong></td></tr></tbody>
+    </table>
+    <h3>Taxa de erro por operador (meta 0,17%)</h3>
+    <table>
+      <thead><tr><th>Operador</th><th class="num">Taxa de erro</th></tr></thead>
+      <tbody><tr><td colspan="2" class="sem">sem dado — sem fonte automática nesta tarefa</td></tr></tbody>
+    </table>
+  </section>
+  <section class="card">
+    <h2>4. Turno T3 · wdossantos (23:00–07:50)</h2>
+    <h3>Produtividade por processo (semana)</h3>
+    <table>
+      <thead><tr><th>Processo</th><th class="num">Unidades</th><th class="num">Horas efetivas</th><th class="num">Horas do processo</th><th class="num">Efetiva (u/h)</th><th class="num">Neta (u/h)</th><th class="num">Meta ef. / neta</th></tr></thead>
+      <tbody><tr><td>checkin</td><td class="num">100</td><td class="num">1,86</td><td class="num">2,03</td><td class="num"><span class="pill bad">53,6</span></td><td class="num">49,2</td><td class="num">197,2 / 118,4</td></tr><tr><td>corrective_count</td><td class="num">3.313</td><td class="num">79,74</td><td class="num">93,61</td><td class="num"><span class="pill good">41,5</span></td><td class="num">35,4</td><td class="num">31,1 / 27,5</td></tr><tr><td>cubing_and_product_data</td><td class="num">70</td><td class="num">3,25</td><td class="num">6,99</td><td class="num"><span class="pill warn">21,5</span></td><td class="num">10,0</td><td class="num">22,7 / 16,1</td></tr><tr><td>cycle_count</td><td class="num">17.325</td><td class="num">100,58</td><td class="num">143,21</td><td class="num"><span class="pill bad">172,2</span></td><td class="num">121,0</td><td class="num">208,1 / 148,0</td></tr><tr><td>inbound_audit</td><td class="num">8.450</td><td class="num">72,92</td><td class="num">102,96</td><td class="num"><span class="pill bad">115,9</span></td><td class="num">82,1</td><td class="num">155,0 / 112,4</td></tr><tr><td>movable_audit</td><td class="num">2.961</td><td class="num">9,59</td><td class="num">13,23</td><td class="num"><span class="pill warn">308,7</span></td><td class="num">223,9</td><td class="num">317,9 / 193,8</td></tr><tr><td>open_transfer</td><td class="num">1.217</td><td class="num">17,32</td><td class="num">24,28</td><td class="num"><span class="pill bad">70,3</span></td><td class="num">50,1</td><td class="num">115,5 / 73,4</td></tr><tr><td>putaway</td><td class="num">99</td><td class="num">0,59</td><td class="num">1,60</td><td class="num"><span class="pill warn">168,4</span></td><td class="num">61,9</td><td class="num">184,5 / 68,6</td></tr><tr><td>quarentine</td><td class="num">2.219</td><td class="num">31,96</td><td class="num">38,31</td><td class="num"><span class="pill bad">69,4</span></td><td class="num">57,9</td><td class="num">83,5 / 51,5</td></tr><tr><td>receiving</td><td class="num">11</td><td class="num">0,25</td><td class="num">3,67</td><td class="num"><span class="pill neutral">44,4</span></td><td class="num">3,0</td><td class="num">–</td></tr><tr><td>stock_audit</td><td class="num">2.312</td><td class="num">35,48</td><td class="num">45,51</td><td class="num"><span class="pill good">65,2</span></td><td class="num">50,8</td><td class="num">60,9 / 46,7</td></tr></tbody>
+    </table>
+    <h3>AT por operador (meta 95%)</h3>
+    <p class="note">Equipe: AT médio 70% · 33 reps · CIA 3 · COA 3</p>
+    <table>
+      <thead><tr><th>Operador</th><th class="num">AT</th><th class="num">TND (h)</th><th class="num">Utilização</th><th>Situação</th><th>Fichaje</th></tr></thead>
+      <tbody><tr><td>willianspere</td><td class="num"><span class="pill bad">49%</span></td><td class="num">0,0</td><td class="num">249%</td><td>abaixo de 80%</td><td class="sem">CIA 1 (178 min) · COA 1 (178 min)</td></tr><tr><td>luipires</td><td class="num"><span class="pill bad">52%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>danieloli</td><td class="num"><span class="pill bad">53%</span></td><td class="num">0,0</td><td class="num">3%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>fromanini</td><td class="num"><span class="pill bad">53%</span></td><td class="num">0,0</td><td class="num">10%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>rcosoliveira</td><td class="num"><span class="pill bad">53%</span></td><td class="num">0,0</td><td class="num">4%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>acsarturi</td><td class="num"><span class="pill bad">54%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>leanddasilva</td><td class="num"><span class="pill bad">57%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>gfsalinas</td><td class="num"><span class="pill bad">60%</span></td><td class="num">0,0</td><td class="num">74%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>dimoreira</td><td class="num"><span class="pill bad">61%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>amuelsaolive</td><td class="num"><span class="pill bad">62%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>leidilopes</td><td class="num"><span class="pill bad">62%</span></td><td class="num">0,0</td><td class="num">80%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>tloliveira</td><td class="num"><span class="pill bad">63%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>jjttakahashi</td><td class="num"><span class="pill bad">64%</span></td><td class="num">0,0</td><td class="num">62%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>rrobvitvitor</td><td class="num"><span class="pill bad">64%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>alevieira</td><td class="num"><span class="pill bad">67%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem">CIA 1 (0 min)</td></tr><tr><td>lucianamsilv</td><td class="num"><span class="pill bad">68%</span></td><td class="num">0,0</td><td class="num">53%</td><td>abaixo de 80%</td><td class="sem">COA 2 (191 min)</td></tr><tr><td>eduardogsilv</td><td class="num"><span class="pill bad">69%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>evdemelo</td><td class="num"><span class="pill bad">71%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>ddddaparecid</td><td class="num"><span class="pill bad">72%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>agalima</td><td class="num"><span class="pill bad">72%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>nvitor</td><td class="num"><span class="pill bad">73%</span></td><td class="num">0,0</td><td class="num">0%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>ricfilho</td><td class="num"><span class="pill bad">75%</span></td><td class="num">0,0</td><td class="num">4%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>sicarneiro</td><td class="num"><span class="pill bad">76%</span></td><td class="num">0,0</td><td class="num">30%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>ronaldolima</td><td class="num"><span class="pill bad">77%</span></td><td class="num">0,0</td><td class="num">14%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>adnilsonmbar</td><td class="num"><span class="pill bad">79%</span></td><td class="num">0,0</td><td class="num">23%</td><td>abaixo de 80%</td><td class="sem"></td></tr><tr><td>uanbarros</td><td class="num"><span class="pill warn">80%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>bsilvtorr</td><td class="num"><span class="pill warn">83%</span></td><td class="num">0,0</td><td class="num">0%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>wglaurang</td><td class="num"><span class="pill warn">85%</span></td><td class="num">0,0</td><td class="num">3%</td><td>atenção (80–94%)</td><td class="sem">CIA 1 (0 min)</td></tr><tr><td>matrgomes</td><td class="num"><span class="pill warn">87%</span></td><td class="num">0,0</td><td class="num">554%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td>carlosedalme</td><td class="num"><span class="pill warn">88%</span></td><td class="num">0,0</td><td class="num">4%</td><td>atenção (80–94%)</td><td class="sem"></td></tr><tr><td colspan="6" class="sem">+3 reps não retornados pela ferramenta (AT ≥ 88%)</td></tr></tbody>
+    </table>
+    <h3>FS/SF por dia (meta 90%)</h3>
+    <table>
+      <thead><tr><th>Dia</th><th class="num">FS no prazo</th><th class="num">SF no prazo</th><th class="num">Atrasos (FS+SF)</th></tr></thead>
+      <tbody><tr><td>22/11 dom</td><td class="num">1 de 1</td><td class="num">0 de 2</td><td class="num">2</td></tr><tr><td>23/11 seg</td><td class="num">0 de 1</td><td class="num">0 de 6</td><td class="num">7</td></tr><tr><td>24/11 ter</td><td class="num">sem evento</td><td class="num">0 de 8</td><td class="num">8</td></tr><tr><td>25/11 qua</td><td class="num">sem evento</td><td class="num">0 de 11</td><td class="num">11</td></tr><tr><td>26/11 qui</td><td class="num">sem evento</td><td class="num">0 de 12</td><td class="num">12</td></tr><tr><td>27/11 sex</td><td class="num">sem evento</td><td class="num">3 de 8</td><td class="num">5</td></tr><tr><td>28/11 sáb</td><td class="num">sem evento</td><td class="num">0 de 7</td><td class="num">7</td></tr><tr><td><strong>Semana</strong></td><td class="num"><strong>1 de 2 (50,0%)</strong></td><td class="num"><strong>3 de 54 (5,6%)</strong></td><td class="num"><strong>52</strong></td></tr></tbody>
+    </table>
+    <h3>Taxa de erro por operador (meta 0,17%)</h3>
+    <table>
+      <thead><tr><th>Operador</th><th class="num">Taxa de erro</th></tr></thead>
+      <tbody><tr><td colspan="2" class="sem">sem dado — sem fonte automática nesta tarefa</td></tr></tbody>
+    </table>
+  </section>
 
-<section class="card">
-<h2>T3 · wdossantos <span class="muted">(23:00–07:50)</span></h2>
-<h3>Produtividade por processo (equipe, 15/11–21/11)</h3>
-<table><thead><tr><th>Processo</th><th class='r'>Efetiva u/h</th><th class='r'>Meta efetiva</th><th class='r'>% efetiva</th><th class='r'>Neta u/h</th><th class='r'>Meta neta</th><th class='r'>% neta</th></tr></thead><tbody>
-<tr><td>corrective_count</td><td class='r'>36,6</td><td class='r'>30,4</td><td class='r'><span class="pill good">120%</span></td><td class='r'>30,9</td><td class='r'>26,0</td><td class='r'><span class="pill good">119%</span></td></tr>
-<tr><td>cubing_and_product_data</td><td class='r'>24,5</td><td class='r'>24,0</td><td class='r'><span class="pill good">102%</span></td><td class='r'>12,8</td><td class='r'>16,4</td><td class='r'><span class="pill bad">78%</span></td></tr>
-<tr><td>cycle_count</td><td class='r'>161,5</td><td class='r'>201,0</td><td class='r'><span class="pill bad">80%</span></td><td class='r'>114,3</td><td class='r'>147,4</td><td class='r'><span class="pill bad">78%</span></td></tr>
-<tr><td>inbound_audit</td><td class='r'>127,5</td><td class='r'>147,5</td><td class='r'><span class="pill bad">86%</span></td><td class='r'>89,7</td><td class='r'>115,5</td><td class='r'><span class="pill bad">78%</span></td></tr>
-<tr><td>movable_audit</td><td class='r'>394,1</td><td class='r'>301,8</td><td class='r'><span class="pill good">131%</span></td><td class='r'>282,0</td><td class='r'>181,1</td><td class='r'><span class="pill good">156%</span></td></tr>
-<tr><td>open_transfer</td><td class='r'>60,8</td><td class='r'>111,9</td><td class='r'><span class="pill bad">54%</span></td><td class='r'>39,0</td><td class='r'>74,3</td><td class='r'><span class="pill bad">52%</span></td></tr>
-<tr><td>quarentine</td><td class='r'>60,5</td><td class='r'>86,0</td><td class='r'><span class="pill bad">70%</span></td><td class='r'>48,1</td><td class='r'>63,0</td><td class='r'><span class="pill bad">76%</span></td></tr>
-<tr><td>stock_audit</td><td class='r'>62,9</td><td class='r'>62,0</td><td class='r'><span class="pill good">101%</span></td><td class='r'>49,4</td><td class='r'>48,4</td><td class='r'><span class="pill good">102%</span></td></tr>
-<tr><td>putaway</td><td class='r'>95,2</td><td class='r'>179,1</td><td class='r'><span class="pill bad">53%</span></td><td class='r'>71,4</td><td class='r'>64,9</td><td class='r'><span class="pill good">110%</span></td></tr>
-<tr><td>stage_out</td><td class='r'>11,8</td><td class='r'>19,0</td><td class='r'><span class="pill bad">62%</span></td><td class='r'>6,7</td><td class='r'>—</td><td class='r'><span class="pill neutral">—</span></td></tr>
-<tr><td>checkin</td><td class='r'>32,8</td><td class='r'>195,1</td><td class='r'><span class="pill bad">17%</span></td><td class='r'>32,8</td><td class='r'>117,9</td><td class='r'><span class="pill bad">28%</span></td></tr>
-</tbody></table>
-<h3>Available Time por operador (meta 95%)</h3>
-<table><thead><tr><th>Operador</th><th class='r'>AT (15/11–21/11)</th></tr></thead><tbody><tr><td>cvinirodr</td><td class='r'><span class="pill bad">19%</span></td></tr><tr><td>rcosoliveira</td><td class='r'><span class="pill bad">41%</span></td></tr><tr><td>willianspere</td><td class='r'><span class="pill bad">42%</span></td></tr><tr><td>danieloli</td><td class='r'><span class="pill bad">43%</span></td></tr><tr><td>luipires</td><td class='r'><span class="pill bad">45%</span></td></tr><tr><td>fromanini</td><td class='r'><span class="pill bad">50%</span></td></tr><tr><td>leanddasilva</td><td class='r'><span class="pill bad">53%</span></td></tr><tr><td>dimoreira</td><td class='r'><span class="pill bad">55%</span></td></tr><tr><td>bsilvtorr</td><td class='r'><span class="pill bad">56%</span></td></tr><tr><td>eduardogsilv</td><td class='r'><span class="pill bad">68%</span></td></tr><tr><td>ricfilho</td><td class='r'><span class="pill bad">69%</span></td></tr><tr><td>uanbarros</td><td class='r'><span class="pill bad">70%</span></td></tr><tr><td>nvitor</td><td class='r'><span class="pill bad">78%</span></td></tr><tr><td>evdemelo</td><td class='r'><span class="pill bad">79%</span></td></tr><tr><td>carlosedalme</td><td class='r'><span class="pill bad">84%</span></td></tr><tr><td>matrgomes</td><td class='r'><span class="pill bad">85%</span></td></tr><tr><td>ronaldolima</td><td class='r'><span class="pill bad">85%</span></td></tr><tr><td>alqsouza</td><td class='r'><span class="pill bad">86%</span></td></tr><tr><td>wglaurang</td><td class='r'><span class="pill bad">87%</span></td></tr><tr><td>lucianamsilv</td><td class='r'><span class="pill bad">87%</span></td></tr><tr><td>cafaraujo</td><td class='r'><span class="pill bad">88%</span></td></tr><tr><td>sicarneiro</td><td class='r'><span class="pill bad">90%</span></td></tr><tr><td>adnilsonmbar</td><td class='r'><span class="pill warn">91%</span></td></tr><tr><td>jjttakahashi</td><td class='r'><span class="pill warn">92%</span></td></tr><tr><td>larissasmart</td><td class='r'><span class="pill warn">94%</span></td></tr></tbody></table><div class='legend'>0 de 25 operadores atingem a meta de 95%. Média da equipe: 69,5%.</div>
-<h3>Fast Start / Strong Finish por dia (meta 90%)</h3>
-<table><thead><tr><th>Dia</th><th class='r'>Fast Start no prazo</th><th class='r'>Strong Finish no prazo</th></tr></thead><tbody><tr><td>15/11</td><td class='r'>1 de 5</td><td class='r'>0 de 3</td></tr><tr><td>16/11</td><td class='r'>sem registros</td><td class='r'>0 de 2</td></tr><tr><td>17/11</td><td class='r'>sem registros</td><td class='r'>0 de 10</td></tr><tr><td>18/11</td><td class='r'>sem registros</td><td class='r'>0 de 12</td></tr><tr><td>19/11</td><td class='r'>sem registros</td><td class='r'>0 de 12</td></tr><tr><td>20/11</td><td class='r'>sem registros</td><td class='r'>0 de 12</td></tr><tr><td>21/11</td><td class='r'>0 de 1</td><td class='r'>0 de 9</td></tr><tr><td><b>Semana</b></td><td class='r'><b>1 de 6 (17%)</b></td><td class='r'><b>0 de 60 (0%)</b></td></tr></tbody></table>
+  <section class="card">
+    <div class="legend">
+      <span><span class="pill good">bom</span> meta atingida</span>
+      <span><span class="pill bad">ruim</span> abaixo da meta</span>
+      <span><span class="pill warn">atenção</span> próximo da meta</span>
+      <span><span class="pill neutral">sem dado</span> fonte indisponível</span>
+    </div>
+  </section>
 
-</section>
-<section class="card note">
-<div class="legend">Efetiva = unidades / horas efetivas. Neta = unidades / horas de processo. Produtividade: verde ≥100% da meta, amarelo 90–99%, vermelho &lt;90%. AT: verde ≥95%, amarelo 90–94,9%, vermelho &lt;90%. Processos sem unidades no período foram omitidos.</div>
-</section>
 </main>
-</body></html>
+</body>
+</html>
